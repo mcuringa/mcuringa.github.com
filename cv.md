@@ -86,6 +86,8 @@ Adjunct Instructor
 
 Refereed articles & proceedings
 -------------------------------
+de Freitas, E., & Curinga, M. (in press). The right to opacity in the cybernetic city: Fugitive belonging and police surveillance. _Qualitative Inquiry_.
+
 Curinga, M., Curinga, R., & Hung, A. C. Y. (under review). Translanguaging with multimodal LLM for tutoring English learners. _Proceedings of the 7th Annual Meeting of the International Society of the Learning Sciences (ISLS)_.
 
 de Freitas, E., & Curinga, M. (2025). [Exposing cybernetic assumptions in urban demographic models: How racial entropy came to shape school segregation and spatial justice](https://doi.org/10.1080/01596306.2025.2599737). _Discourse: Studies in the Cultural Politics of Education_, 1–15. [[research gate](https://www.researchgate.net/publication/399000843_Exposing_cybernetic_assumptions_in_urban_demographic_models_how_racial_entropy_came_to_shape_school_segregation_and_spatial_justice)]
@@ -133,6 +135,8 @@ Curinga, R., Curinga, M., & Hung, A. C. Y. (2026) ChatGPT as a multilingual/mult
 de Freitas, E., & Curinga, M. (2026) Using game aesthetics to explore the affective atmosphere of school buildings. _The 2026 Annual Meeting of the American Education Research Association_, Los Angeles, CA, April 8-12, 2026.
 
 de Freitas, E., & Curinga, M. (2026) Exploring control societies through surreal game aesthetics: Adolescents reclaiming school buildings in NYC. _The 9th European Congress of Qualitative Inquiry (ECQI 2026)_, Athens, Greece, January 13-16, 2026.
+
+Curinga, R., & Curinga, M. (2025). ChatGPT Translanguaging for Multilingual Learners. _NYS TESOL Conference 2025_, New York, July 25, 2025.
 
 Curinga, M. (2025) Learning as Computational Thinking. _The 2025 Annual Meeting of the American Education Research Association_, Denver, CO, April 23-27, 2025.
 
