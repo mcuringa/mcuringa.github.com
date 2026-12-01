@@ -86,6 +86,8 @@ Adjunct Instructor
 
 Refereed articles & proceedings
 -------------------------------
+Curinga, M., Curinga, R., & Hung, A. C. Y. (under review). Translanguaging with multimodal LLM for tutoring English learners. _Proceedings of the 7th Annual Meeting of the International Society of the Learning Sciences (ISLS)_.
+
 de Freitas, E., & Curinga, M. (2025). [Exposing cybernetic assumptions in urban demographic models: How racial entropy came to shape school segregation and spatial justice](https://doi.org/10.1080/01596306.2025.2599737). _Discourse: Studies in the Cultural Politics of Education_, 1–15. [[research gate](https://www.researchgate.net/publication/399000843_Exposing_cybernetic_assumptions_in_urban_demographic_models_how_racial_entropy_came_to_shape_school_segregation_and_spatial_justice)]
 
 Uttamchandani, S., Curinga, M., & Drew, J. (2024). [Cartographic Syntonicity as a Tool for Equitable Computer Science Education](https://doi.org/10.22318/icls2024.796467). In Lindgren, R., Asino, T. I., Kyza, E. A., Looi, C. K., Keifert, D. T., & Suárez, E. (Eds.), _Proceedings of the 18th International Conference of the Learning Sciences - ICLS 2024_ (pp. 1327-1330). International Society of the Learning Sciences.
@@ -106,11 +108,15 @@ Sullivan, I., Garrison, J. R., & Curinga, M. (2011). Wikiotics: the interactive 
 
 Books
 -----
-de Freitas, E., Curinga, M., Roman-Dixon, E., & Webb, T. (Eds.). (2026 - in press). [_Learning Under Algorithmic Conditions_](https://www.upress.umn.edu/9781517920050/learning-under-algorithmic-conditions/). University of Minnesota Press.
+de Freitas, E., Curinga, M., Roman-Dixon, E., & Webb, T. (Eds.). (2026). [_Learning Under Algorithmic Conditions_](https://www.upress.umn.edu/9781517920050/learning-under-algorithmic-conditions/). University of Minnesota Press.
 
 Book chapters
 -------------
-Curinga, M. (2026 - in press). Learning, Algorithms and Computational Thinking. In E. de Freitas, M. Curinga, E. Roman-Dixon, & T. Webb (Eds.), _Learning Under Algorithmic Conditions_. University of Minnesota Press.
+Curinga, M., Uttamchandani, S., Hogan, T., & de Freitas, E. (in press - 2027). Rethinking maker pedagogies and STEAM curriculum in terms of political aesthetics. In M. Priestley, S. Philippou, R. Heydon, & K. Lowe (Eds.), _Bloomsbury Handbook on Curriculum Making_. Bloomsbury.
+
+Curinga, M. (2026). Learning, Algorithms and Computational Thinking. In E. de Freitas, M. Curinga, E. Roman-Dixon, & T. Webb (Eds.), _Learning Under Algorithmic Conditions_. University of Minnesota Press.
+
+de Freitas, E., & Curinga, M. (2025). Computational thinking and the infant mind: Software studies between empiricism and nativism. In _Posthuman Social Science and Computational Culture_. Routledge.
 
 de Freitas, E., & Curinga, M. (2026). [Computational thinking and the infant mind: Software studies between empiricism and nativism](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003538769-12/computational-thinking-infant-mind-elizabeth-de-freitas-matthew-curinga). In E. de Freitas, _Posthuman social science in computational cultures: Essays on methodology, theory, and practice_. Routledge.
 
@@ -118,18 +124,23 @@ Curinga, M., & Saravanos, A. (2016). [Mobile First Instructional Design](https:/
 
 Refereed conference papers & presentations
 ------------------------------------------
+Hung, A. C. Y., Curinga, R., & Curinga, M. (2006, September 25). Translanguaging with AI: Examining ChatGPT as a bilingual tutor for English learners preparing for high-stakes exam. 16th Applied Linguistics and Professional Practice Annual Conference, New York City, NY, September 25-27, 2026.
 
-Curinga, R., Curinga, M., & Hung, A. C. Y. (2026 - accepted) ChatGPT as a multilingual/multicultural tutor for adolescent and adult English learners. _The 2026 Annual Meeting of the American Education Research Association_, Los Angeles, CA, April 8-12, 2026.
+Uttamchandani, S., Curinga, M., Hogan, T., Kiselev, Z., Borysova, O., Dechirico, G., Khan, M., & Chen, W. (2026, March 22). Youth-Driven Map-Making with Open Data / Maps @ MIXI Club. _Open Data Week 2026_, New York City, NY, March 22-29, 2026.
 
-de Freitas, E., & Curinga, M. (2026 - accepted) Using game aesthetics to explore the affective atmosphere of school buildings. _The 2026 Annual Meeting of the American Education Research Association_, Los Angeles, CA, April 8-12, 2026.
+Curinga, R., Curinga, M., & Hung, A. C. Y. (2026) ChatGPT as a multilingual/multicultural tutor for adolescent and adult English learners. _The 2026 Annual Meeting of the American Education Research Association_, Los Angeles, CA, April 8-12, 2026.
+
+de Freitas, E., & Curinga, M. (2026) Using game aesthetics to explore the affective atmosphere of school buildings. _The 2026 Annual Meeting of the American Education Research Association_, Los Angeles, CA, April 8-12, 2026.
 
 de Freitas, E., & Curinga, M. (2026) Exploring control societies through surreal game aesthetics: Adolescents reclaiming school buildings in NYC. _The 9th European Congress of Qualitative Inquiry (ECQI 2026)_, Athens, Greece, January 13-16, 2026.
 
 Curinga, M. (2025) Learning as Computational Thinking. _The 2025 Annual Meeting of the American Education Research Association_, Denver, CO, April 23-27, 2025.
 
-Curinga, M., & de Freitas E. (2025) Mapping Student Flow Through Fragmented School Buildings. _The 2025 Annual Meeting of the American Education Research Association_, Denver, CO, April 23-27, .
+Curinga, M., & de Freitas E. (2025) Mapping Student Flow Through Fragmented School Buildings. _The 2025 Annual Meeting of the American Education Research Association_, Denver, CO, April 23-27, 2025.
 
 de Freitas E., & Curinga, M. (2025) How the concept of racial entropy came to shape ideas about school segregation: A critical analysis of the cybernetic assumptions in school demographic models. _The 2025 Annual Meeting of the American Education Research Association_, Denver, CO, April 23-27, 2025.
+
+Curinga, R., Curinga, M., & Hung, A. C. Y. (2025). ChatGPT Translanguaging for multilingual learners. _American Applied Linguistics Association Annual Conference 2025_, Denver, CO, March 21-25, 2025.
 
 Curinga, M., de Freitas, E., Deninno, G., Zhumabaikyzy, A., & Filipek, C. (2025). Visualizing NYC School Colocations. _NYC Open Data Week 2025_, New York, NY, March 16-24, 2025.
 
